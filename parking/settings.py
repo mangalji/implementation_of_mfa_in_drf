@@ -224,7 +224,7 @@ AUTH_USER_MODEL = "parkeasy.CustomUser"
 #SMTP configurations
 
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
-EMAIL_HOST = config("EMAIL_HOST", cast=str, default="myemail@gmail.com")
+EMAIL_HOST = config("EMAIL_HOST", cast=str, default="mangal.ji493@gmail.com")
 EMAIL_PORT = config("EMAIL_PORT", cast=str, default="587")
 EMAIL_USE_TLS=True
 EMAIL_HOST_USER = config("EMAIL_HOST_USER", cast=str, default=None)
